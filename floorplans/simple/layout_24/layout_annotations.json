@@ -1,7 +1,7 @@
 {
   "metadata": {
     "total_annotations": 109,
-    "export_date": "2026-04-22T10:38:28.589059",
+    "export_date": "2026-11-26T09:58:06.471868",
     "attributes": {
       "1": {
         "aname": "Entity",
@@ -1158,25 +1158,6 @@
         "radius": 39.05
       },
       "area": 4790,
-      "exhibit_number": "10",
-      "artifact_info": {
-        "name": null,
-        "description": null,
-        "period": null,
-        "collection": null,
-        "notes": null
-      }
-    },
-    {
-      "id": "1_vEsgZkQa",
-      "annotation_number": 69,
-      "shape": "circle",
-      "coordinates": {
-        "center_x": 1904,
-        "center_y": 1317,
-        "radius": 47.01
-      },
-      "area": 6942,
       "exhibit_number": "10",
       "artifact_info": {
         "name": null,
@@ -2869,6 +2850,25 @@
       },
       "area": 7244,
       "exhibit_number": "99",
+      "artifact_info": {
+        "name": null,
+        "description": null,
+        "period": null,
+        "collection": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "1_vEsgZkQa",
+      "annotation_number": 69,
+      "shape": "circle",
+      "coordinates": {
+        "center_x": 1904,
+        "center_y": 1317,
+        "radius": 47.01
+      },
+      "area": 6942,
+      "exhibit_number": "100",
       "artifact_info": {
         "name": null,
         "description": null,

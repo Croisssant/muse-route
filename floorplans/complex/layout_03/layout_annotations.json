@@ -1,7 +1,7 @@
 {
   "metadata": {
     "total_annotations": 59,
-    "export_date": "2026-04-16T16:10:54.198653",
+    "export_date": "2026-11-26T09:57:43.487074",
     "attributes": {
       "1": {
         "aname": "Entity",
@@ -1467,25 +1467,6 @@
       }
     },
     {
-      "id": "1_jC0EagWF",
-      "annotation_number": 20,
-      "shape": "circle",
-      "coordinates": {
-        "center_x": 2520.5354,
-        "center_y": 2304.48925,
-        "radius": 50.05
-      },
-      "area": 7869,
-      "exhibit_number": "30",
-      "artifact_info": {
-        "name": null,
-        "description": null,
-        "period": null,
-        "collection": null,
-        "notes": null
-      }
-    },
-    {
       "id": "1_lC1qQK3c",
       "annotation_number": 30,
       "shape": "circle",
@@ -1591,25 +1572,6 @@
       },
       "area": 9868,
       "exhibit_number": "35",
-      "artifact_info": {
-        "name": null,
-        "description": null,
-        "period": null,
-        "collection": null,
-        "notes": null
-      }
-    },
-    {
-      "id": "1_86CXVg3L",
-      "annotation_number": 26,
-      "shape": "circle",
-      "coordinates": {
-        "center_x": 2004.4258,
-        "center_y": 2536.53848,
-        "radius": 56.05
-      },
-      "area": 9868,
-      "exhibit_number": "36",
       "artifact_info": {
         "name": null,
         "description": null,
@@ -1857,6 +1819,44 @@
       },
       "area": 7756,
       "exhibit_number": "48",
+      "artifact_info": {
+        "name": null,
+        "description": null,
+        "period": null,
+        "collection": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "1_jC0EagWF",
+      "annotation_number": 20,
+      "shape": "circle",
+      "coordinates": {
+        "center_x": 2520.5354,
+        "center_y": 2304.48925,
+        "radius": 50.05
+      },
+      "area": 7869,
+      "exhibit_number": "49",
+      "artifact_info": {
+        "name": null,
+        "description": null,
+        "period": null,
+        "collection": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "1_86CXVg3L",
+      "annotation_number": 26,
+      "shape": "circle",
+      "coordinates": {
+        "center_x": 2004.4258,
+        "center_y": 2536.53848,
+        "radius": 56.05
+      },
+      "area": 9868,
+      "exhibit_number": "50",
       "artifact_info": {
         "name": null,
         "description": null,

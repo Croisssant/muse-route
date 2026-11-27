@@ -8,3 +8,5 @@
 26: Japanese
 28-33: Japanese
 36-39: Japanese
+42: Japanese
+43: Mesopotamian

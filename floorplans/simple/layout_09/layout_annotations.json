@@ -1,7 +1,7 @@
 {
   "metadata": {
     "total_annotations": 52,
-    "export_date": "2026-04-20T17:31:20.194218",
+    "export_date": "2026-11-26T09:58:04.011296",
     "attributes": {
       "1": {
         "aname": "Entity",
@@ -1655,25 +1655,6 @@
       }
     },
     {
-      "id": "1_Q0HauKxC",
-      "annotation_number": 40,
-      "shape": "circle",
-      "coordinates": {
-        "center_x": 2878,
-        "center_y": 2191,
-        "radius": 37.12
-      },
-      "area": 4329,
-      "exhibit_number": "27",
-      "artifact_info": {
-        "name": null,
-        "description": null,
-        "period": null,
-        "collection": null,
-        "notes": null
-      }
-    },
-    {
       "id": "1_0nSXCtX7",
       "annotation_number": 41,
       "shape": "circle",
@@ -1902,25 +1883,6 @@
       }
     },
     {
-      "id": "1_Tw47KGYd",
-      "annotation_number": 13,
-      "shape": "circle",
-      "coordinates": {
-        "center_x": 2975,
-        "center_y": 1434,
-        "radius": 38.05
-      },
-      "area": 4549,
-      "exhibit_number": "40",
-      "artifact_info": {
-        "name": null,
-        "description": null,
-        "period": null,
-        "collection": null,
-        "notes": null
-      }
-    },
-    {
       "id": "1_YFB2ytp7",
       "annotation_number": 25,
       "shape": "circle",
@@ -1950,6 +1912,44 @@
       },
       "area": 5309,
       "exhibit_number": "41",
+      "artifact_info": {
+        "name": null,
+        "description": null,
+        "period": null,
+        "collection": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "1_Q0HauKxC",
+      "annotation_number": 40,
+      "shape": "circle",
+      "coordinates": {
+        "center_x": 2878,
+        "center_y": 2191,
+        "radius": 37.12
+      },
+      "area": 4329,
+      "exhibit_number": "42",
+      "artifact_info": {
+        "name": null,
+        "description": null,
+        "period": null,
+        "collection": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "1_Tw47KGYd",
+      "annotation_number": 13,
+      "shape": "circle",
+      "coordinates": {
+        "center_x": 2975,
+        "center_y": 1434,
+        "radius": 38.05
+      },
+      "area": 4549,
+      "exhibit_number": "43",
       "artifact_info": {
         "name": null,
         "description": null,

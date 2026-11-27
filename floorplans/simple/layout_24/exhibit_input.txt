@@ -26,3 +26,4 @@
 45-46: Ancient Egyptian
 48-51: Ancient Egyptian
 71-73: Ancient Egyptian
+100: Japanese

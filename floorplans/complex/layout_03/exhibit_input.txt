@@ -1,3 +1,5 @@
 1-23: Greek
 24-36: Ancient Egyptian
 37-48: Tang dynasty
+49: Greek
+50: Ancient Egyptian

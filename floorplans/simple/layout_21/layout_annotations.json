@@ -1,7 +1,7 @@
 {
   "metadata": {
     "total_annotations": 64,
-    "export_date": "2026-04-22T09:52:07.848947",
+    "export_date": "2026-11-26T09:58:05.101484",
     "attributes": {
       "1": {
         "aname": "Entity",
@@ -1236,25 +1236,6 @@
       }
     },
     {
-      "id": "1_KEgtwt2y",
-      "annotation_number": 32,
-      "shape": "circle",
-      "coordinates": {
-        "center_x": 2187,
-        "center_y": 1006,
-        "radius": 38.33
-      },
-      "area": 4614,
-      "exhibit_number": "5",
-      "artifact_info": {
-        "name": null,
-        "description": null,
-        "period": null,
-        "collection": null,
-        "notes": null
-      }
-    },
-    {
       "id": "1_jobMzZot",
       "annotation_number": 33,
       "shape": "circle",
@@ -2158,6 +2139,25 @@
       },
       "area": 4329,
       "exhibit_number": "53",
+      "artifact_info": {
+        "name": null,
+        "description": null,
+        "period": null,
+        "collection": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "1_KEgtwt2y",
+      "annotation_number": 32,
+      "shape": "circle",
+      "coordinates": {
+        "center_x": 2187,
+        "center_y": 1006,
+        "radius": 38.33
+      },
+      "area": 4614,
+      "exhibit_number": "54",
       "artifact_info": {
         "name": null,
         "description": null,
